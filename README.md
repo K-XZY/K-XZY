@@ -29,8 +29,8 @@ MEng in Robotics and Artificial Intelligence
 
 - **Personal Website**: [k-xzy.github.io](https://k-xzy.github.io) — Research notes, paper summaries, and technical blog posts
 - **GitHub**: [@K-XZY](https://github.com/K-XZY)
-- **LinkedIn**: [Your LinkedIn URL]
-- **Email**: [Your email]
+- **LinkedIn**: [linkedin.com/in/kevinxie](https://linkedin.com/in/kevinxie)
+- **Email**: See my [website](https://k-xzy.github.io) for contact info
 
 ---
 
